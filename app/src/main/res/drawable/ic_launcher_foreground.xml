@@ -1,0 +1,19 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp" android:height="108dp"
+    android:viewportWidth="108" android:viewportHeight="108">
+    <group android:scaleX="0.88" android:scaleY="0.88" android:pivotX="54" android:pivotY="54">
+        <!-- feuille -->
+        <path android:fillColor="#FFFFFF"
+            android:pathData="M37,70 H71 A3,3 0 0 1 74,73 V93 A3,3 0 0 1 71,96 H37 A3,3 0 0 1 34,93 V73 A3,3 0 0 1 37,70 Z" />
+        <path android:fillColor="#9DB7DE" android:pathData="M40,77 h28 v3 h-28 z" />
+        <path android:fillColor="#9DB7DE" android:pathData="M40,83 h20 v3 h-20 z" />
+        <path android:fillColor="#9DB7DE" android:pathData="M40,89 h24 v3 h-24 z" />
+        <!-- entonnoir -->
+        <path android:fillColor="#FFB300" android:pathData="M26,32 H82 L60,56 V64 L48,72 V56 Z" />
+        <!-- lien (deux maillons) -->
+        <path android:strokeColor="#FFFFFF" android:strokeWidth="3"
+            android:pathData="M42.5,13 H50.5 A5.5,5.5 0 0 1 50.5,24 H42.5 A5.5,5.5 0 0 1 42.5,13 Z" />
+        <path android:strokeColor="#FFFFFF" android:strokeWidth="3"
+            android:pathData="M57.5,13 H65.5 A5.5,5.5 0 0 1 65.5,24 H57.5 A5.5,5.5 0 0 1 57.5,13 Z" />
+    </group>
+</vector>
